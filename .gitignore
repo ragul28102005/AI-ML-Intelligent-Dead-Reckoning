@@ -1,0 +1,20 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE settings
+.vscode/
+.idea/
+
+# Private phone sensor recordings
+sensor_data/phone_accelerometer.csv
+sensor_data/walking_sensor_data.csv
+
+# Temporary files
+*.log
+.DS_Store
